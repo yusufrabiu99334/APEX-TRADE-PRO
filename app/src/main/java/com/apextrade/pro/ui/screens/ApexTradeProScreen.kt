@@ -285,7 +285,7 @@ private fun HeroBannerCard(onStartAnalysis: () -> Unit) {
                 )
 
                 Image(
-                    painter = painterResource(id = R.drawable.apex_dashboard_preview),
+                    painter = painterResource(id = R.drawable.apex_logo),
                     contentDescription = "Apex Trade Pro Interface Preview",
                     modifier = Modifier
                         .fillMaxWidth()
